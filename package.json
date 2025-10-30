@@ -1,0 +1,18 @@
+{
+  "name": "nutribox-website",
+  "version": "1.0.0",
+  "description": "A modern, responsive website for Nutribox - a subscription-based healthy meal delivery service",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000 -o"
+  },
+  "keywords": [
+    "healthy tiffin service",
+    "online meal subscription",
+    "healthy food delivery India",
+    "nutrition",
+    "meal delivery"
+  ],
+  "author": "Nutribox",
+  "license": "MIT"
+}
