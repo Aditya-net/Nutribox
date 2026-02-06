@@ -1,8 +1,3 @@
-# WARP.md
-
-This file provides guidance to WARP (warp.dev) when working with code in this repository.
-
-## Project Overview
 
 Nutribox is a subscription-based healthy meal delivery service website. This is a static website built with vanilla HTML5, CSS3, and JavaScript, focusing on a modern, responsive design for promoting meal subscription plans.
 
@@ -159,3 +154,4 @@ Change CSS variables in `:root` selector. All colors cascade from these variable
 ## Windows-Specific Notes
 
 This project is currently developed on Windows (PowerShell). File paths use backslashes, but web paths in code use forward slashes as per web standards.
+
